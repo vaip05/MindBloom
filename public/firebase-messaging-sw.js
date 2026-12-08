@@ -25,8 +25,8 @@ messaging.onBackgroundMessage((payload) => {
 
   self.registration.showNotification(title, {
     body,
-    icon: '/favicon.svg',
-    badge: '/favicon.svg',
+    icon: '/assets/images/favicon.svg',
+    badge: '/assets/images/favicon.svg',
     tag: data.tag || 'mindbloom-reminder',
     requireInteraction: true,
     data: {

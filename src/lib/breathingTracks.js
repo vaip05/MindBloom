@@ -2,9 +2,9 @@ const STORAGE_KEY = 'mindbloom-breathing-track'
 
 export const BREATHING_TRACKS = [
   { id: 'off', name: 'Off', src: null },
-  { id: 'lofi', name: 'Lofi', src: '/audio/lofi.mp3' },
-  { id: 'fireplace', name: 'Fireplace', src: '/audio/fireplace.mp3' },
-  { id: 'ocean', name: 'Ocean', src: '/audio/ocean.mp3' },
+  { id: 'lofi', name: 'Lofi', src: '/assets/sounds/lofi.mp3' },
+  { id: 'fireplace', name: 'Fireplace', src: '/assets/sounds/fireplace.mp3' },
+  { id: 'ocean', name: 'Ocean', src: '/assets/sounds/ocean.mp3' },
 ]
 
 export function getBreathingTrack(id) {

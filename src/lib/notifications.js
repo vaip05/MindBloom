@@ -108,7 +108,7 @@ export function showWellnessNotification({ title, body, tag, reminderId }) {
   try {
     new Notification(notice.title, {
       body: notice.body,
-      icon: '/favicon.svg',
+      icon: '/assets/images/favicon.svg',
       tag: tag || 'mindbloom-reminder',
       requireInteraction: true,
     })

@@ -3,13 +3,13 @@ import { useEffect, useRef, useState } from 'react'
 const STORAGE_KEY = 'mindbloom-breathing-voice'
 
 const CLIPS = {
-  inhale: '/audio/voice/breathe-in.wav',
-  hold: '/audio/voice/hold.wav',
-  exhale: '/audio/voice/breathe-out.wav',
-  4: '/audio/voice/four-cycles.wav',
-  6: '/audio/voice/six-cycles.wav',
-  last: '/audio/voice/last-cycle.wav',
-  finished: '/audio/voice/finished.wav',
+  inhale: '/assets/sounds/voice/breathe-in.wav',
+  hold: '/assets/sounds/voice/hold.wav',
+  exhale: '/assets/sounds/voice/breathe-out.wav',
+  4: '/assets/sounds/voice/four-cycles.wav',
+  6: '/assets/sounds/voice/six-cycles.wav',
+  last: '/assets/sounds/voice/last-cycle.wav',
+  finished: '/assets/sounds/voice/finished.wav',
 }
 
 function readEnabled() {
